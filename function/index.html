@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="result"> <br>
+    <button onclick="myFunction(1)">1</button>
+     <button onclick="myFunction(2)">2</button>
+     <button onclick="myFunction('+')">+</button>
+     <button onclick="getResult()">=</button>
+    <script>
+        function myFunction(num){
+            document.getElementById("result").value+=num;
+        }
+        function getResult(){
+            let old = document.getElementById("result").value;
+            let total = eval(old);
+            document.getElementById("result").value = total;
+        }
+
+        
+
+
+          /* 
+        function myRep(num){
+            let outPut="";
+            for(let i=1; i<=num; i++){
+                outPut+="<h1> Hello World </h1>";
+            }
+            document.getElementById("result").innerHTML=outPut;
+        }
+        myRep(10);
+
+      let a =5;
+        let b=6;
+        console.log(a+b);
+        let c=50
+        let d=100
+        console.log(c-d);
+ 
+
+        function add( a, b){
+           console.log(a+b);
+        }
+        add(5,6);
+        add(10,20);
+        add(100,200);
+
+            
+
+        function evenOrOdd(num){
+            if(num%2==0){
+                console.log(num+" is even");
+            }else{
+                console.log(num+" is odd");
+            }
+        }
+        evenOrOdd(5);
+        evenOrOdd(10);
+
+        */
+
+
+
+    </script>
+</body>
+</html>
